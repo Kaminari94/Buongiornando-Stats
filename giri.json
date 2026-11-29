@@ -6622,5 +6622,17 @@
         "tempo": 25087.522895,
         "delta": -10062.624112,
         "classe": "BGP"
+    },
+    {
+        "data": "29/11/2026",
+        "ora": "07:55:32.458949",
+        "timestamp": 1795935331,
+        "id_messaggio": 28788,
+        "frase": "Aaaah l'odore del buongiornando al mattino...",
+        "id_frase": 121,
+        "colore": "rosso",
+        "tempo": 28532.458949,
+        "delta": 3444.936054,
+        "classe": "BGP"
     }
 ]
