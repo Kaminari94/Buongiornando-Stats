@@ -6634,5 +6634,17 @@
         "tempo": 28532.458949,
         "delta": 3444.936054,
         "classe": "BGP"
+    },
+    {
+        "data": "30/11/2026",
+        "ora": "08:44:44.683349",
+        "timestamp": 1796024684,
+        "id_messaggio": 28796,
+        "frase": "Nel dubbio, buongiornandami!",
+        "id_frase": 33,
+        "colore": "rosso",
+        "tempo": 31484.683349,
+        "delta": 2952.2244,
+        "classe": "BGP"
     }
 ]
