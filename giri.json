@@ -6646,5 +6646,17 @@
         "tempo": 31484.683349,
         "delta": 2952.2244,
         "classe": "BGP"
+    },
+    {
+        "data": "01/12/2026",
+        "ora": "07:40:58.276867",
+        "timestamp": 1796107257,
+        "id_messaggio": 28834,
+        "frase": "Non \u00e8 la specie pi\u00f9 forte che sopravvive, ma quella che dice pi\u00f9 buongiornando!",
+        "id_frase": 4,
+        "colore": "verde",
+        "tempo": 27658.276867,
+        "delta": -3826.406482,
+        "classe": "BGP"
     }
 ]
