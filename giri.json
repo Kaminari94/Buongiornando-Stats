@@ -6658,5 +6658,17 @@
         "tempo": 27658.276867,
         "delta": -3826.406482,
         "classe": "BGP"
+    },
+    {
+        "data": "02/12/2026",
+        "ora": "08:46:19.154311",
+        "timestamp": 1796197578,
+        "id_messaggio": 28854,
+        "frase": "Giornandoooo! Dicett o prevete a badessa: senza denar nun se cantan messe!",
+        "id_frase": 146,
+        "colore": "rosso",
+        "tempo": 31579.154311,
+        "delta": 3920.877444,
+        "classe": "BGP"
     }
 ]
