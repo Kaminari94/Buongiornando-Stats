@@ -6670,5 +6670,17 @@
         "tempo": 31579.154311,
         "delta": 3920.877444,
         "classe": "BGP"
+    },
+    {
+        "data": "03/12/2026",
+        "ora": "06:19:39.884382",
+        "timestamp": 1796275179,
+        "id_messaggio": 28858,
+        "frase": "Svegliarsi \u00e8 difficile... ma buongiornare lo \u00e8 ancora di pi\u00f9!",
+        "id_frase": 38,
+        "colore": "verde",
+        "tempo": 22779.884382,
+        "delta": -8799.269929,
+        "classe": "BGP"
     }
 ]
