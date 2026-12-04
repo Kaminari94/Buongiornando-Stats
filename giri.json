@@ -6682,5 +6682,17 @@
         "tempo": 22779.884382,
         "delta": -8799.269929,
         "classe": "BGP"
+    },
+    {
+        "data": "04/12/2026",
+        "ora": "09:40:50.888478",
+        "timestamp": 1796373650,
+        "id_messaggio": 28881,
+        "frase": "Il buongiornando \u00e8 il segreto della felicit\u00e0!",
+        "id_frase": 53,
+        "colore": "rosso",
+        "tempo": 34850.888478,
+        "delta": 12071.004096,
+        "classe": "BGP"
     }
 ]
