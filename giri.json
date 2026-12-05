@@ -6694,5 +6694,17 @@
         "tempo": 34850.888478,
         "delta": 12071.004096,
         "classe": "BGP"
+    },
+    {
+        "data": "05/12/2026",
+        "ora": "07:05:56.186035",
+        "timestamp": 1796450755,
+        "id_messaggio": 28883,
+        "frase": "Beh noi... Lavoriamo nel buongiornando di precisione: tecnologie avanzate al servizio di progettazioni particolari.. Non so... Hardware e quelle cose... Cio\u00e8...",
+        "id_frase": 63,
+        "colore": "verde",
+        "tempo": 25556.186035,
+        "delta": -9294.702443,
+        "classe": "BGP"
     }
 ]
