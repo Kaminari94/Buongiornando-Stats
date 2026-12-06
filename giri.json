@@ -6706,5 +6706,17 @@
         "tempo": 25556.186035,
         "delta": -9294.702443,
         "classe": "BGP"
+    },
+    {
+        "data": "06/12/2026",
+        "ora": "08:55:21.501208",
+        "timestamp": 1796543720,
+        "id_messaggio": 28914,
+        "frase": "Giornandooooo, il buongiorno che raccomando!",
+        "id_frase": 141,
+        "colore": "rosso",
+        "tempo": 32121.501208,
+        "delta": 6565.315173,
+        "classe": "BGP"
     }
 ]
