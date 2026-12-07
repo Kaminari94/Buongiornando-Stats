@@ -6718,5 +6718,17 @@
         "tempo": 32121.501208,
         "delta": 6565.315173,
         "classe": "BGP"
+    },
+    {
+        "data": "07/12/2026",
+        "ora": "09:38:50.801703",
+        "timestamp": 1796632730,
+        "id_messaggio": 28923,
+        "frase": "Chi chiagn fott a chi rir! E chi buongiornanda fott a tutt quanta!",
+        "id_frase": 153,
+        "colore": "rosso",
+        "tempo": 34730.801703,
+        "delta": 2609.300495,
+        "classe": "BGP"
     }
 ]
