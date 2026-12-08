@@ -6730,5 +6730,17 @@
         "tempo": 34730.801703,
         "delta": 2609.300495,
         "classe": "BGP"
+    },
+    {
+        "data": "08/12/2026",
+        "ora": "09:05:34.152009",
+        "timestamp": 1796717132,
+        "id_messaggio": 28927,
+        "frase": "Non esiste buongiornando pacifista!!!",
+        "id_frase": 115,
+        "colore": "verde",
+        "tempo": 32734.152009,
+        "delta": -1996.649694,
+        "classe": "BGP"
     }
 ]
