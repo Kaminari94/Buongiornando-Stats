@@ -6742,5 +6742,17 @@
         "tempo": 32734.152009,
         "delta": -1996.649694,
         "classe": "BGP"
+    },
+    {
+        "data": "09/12/2026",
+        "ora": "06:19:16.705615",
+        "timestamp": 1796793556,
+        "id_messaggio": 28938,
+        "frase": "In tiempo 'e tempesta, ogne pertuso \u00e8 puort! Giornandooo!",
+        "id_frase": 151,
+        "colore": "verde",
+        "tempo": 22756.705615,
+        "delta": -9977.446394,
+        "classe": "BGP"
     }
 ]
