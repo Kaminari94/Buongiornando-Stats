@@ -6754,5 +6754,17 @@
         "tempo": 22756.705615,
         "delta": -9977.446394,
         "classe": "BGP"
+    },
+    {
+        "data": "10/12/2026",
+        "ora": "09:02:10.045495",
+        "timestamp": 1796889729,
+        "id_messaggio": 28957,
+        "frase": "Da un grande buongiornando derivano grandi responsabilit\u00e0!",
+        "id_frase": 28,
+        "colore": "rosso",
+        "tempo": 32530.045495,
+        "delta": 9773.33988,
+        "classe": "BGP"
     }
 ]
