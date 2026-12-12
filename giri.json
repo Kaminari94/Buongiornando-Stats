@@ -6778,5 +6778,17 @@
         "tempo": 35988.382939,
         "delta": 3458.337444,
         "classe": "BGP"
+    },
+    {
+        "data": "12/12/2026",
+        "ora": "08:56:41.887127",
+        "timestamp": 1797062201,
+        "id_messaggio": 28983,
+        "frase": "La vita \u00e8 come una scarpa... Non puoi bere una mucca perch\u00e8 la terra \u00e8 una carota! Buongiornando!",
+        "id_frase": 82,
+        "colore": "verde",
+        "tempo": 32201.887127,
+        "delta": -3786.495812,
+        "classe": "BGP"
     }
 ]
