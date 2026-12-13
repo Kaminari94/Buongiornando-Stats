@@ -6790,5 +6790,17 @@
         "tempo": 32201.887127,
         "delta": -3786.495812,
         "classe": "BGP"
+    },
+    {
+        "data": "13/12/2026",
+        "ora": "09:43:13.839139",
+        "timestamp": 1797151393,
+        "id_messaggio": 28997,
+        "frase": "Voglio il buongiornando e lo voglio adesso!",
+        "id_frase": 30,
+        "colore": "rosso",
+        "tempo": 34993.839139,
+        "delta": 2791.952012,
+        "classe": "BGP"
     }
 ]
