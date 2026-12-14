@@ -6802,5 +6802,17 @@
         "tempo": 34993.839139,
         "delta": 2791.952012,
         "classe": "BGP"
+    },
+    {
+        "data": "14/12/2026",
+        "ora": "08:56:06.333252",
+        "timestamp": 1797234965,
+        "id_messaggio": 29017,
+        "frase": "Il buongiornando \u00e8 il profumo della vita!",
+        "id_frase": 40,
+        "colore": "verde",
+        "tempo": 32166.333252,
+        "delta": -2827.505887,
+        "classe": "BGP"
     }
 ]
