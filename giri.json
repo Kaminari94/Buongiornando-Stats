@@ -6814,5 +6814,17 @@
         "tempo": 32166.333252,
         "delta": -2827.505887,
         "classe": "BGP"
+    },
+    {
+        "data": "15/12/2026",
+        "ora": "08:15:11.142560",
+        "timestamp": 1797318910,
+        "id_messaggio": 29019,
+        "frase": "La vita \u00e8 troppo breve per non dire buongiornando!",
+        "id_frase": 45,
+        "colore": "verde",
+        "tempo": 29711.14256,
+        "delta": -2455.190692,
+        "classe": "BGP"
     }
 ]
