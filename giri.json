@@ -6826,5 +6826,17 @@
         "tempo": 29711.14256,
         "delta": -2455.190692,
         "classe": "BGP"
+    },
+    {
+        "data": "16/12/2026",
+        "ora": "09:24:18.827116",
+        "timestamp": 1797409458,
+        "id_messaggio": 29062,
+        "frase": "Quando il giorno si fa duro, i Nandi iniziano a buongiornandare!",
+        "id_frase": 47,
+        "colore": "rosso",
+        "tempo": 33858.827116,
+        "delta": 4147.684556,
+        "classe": "BGP"
     }
 ]
