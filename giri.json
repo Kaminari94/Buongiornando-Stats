@@ -6838,5 +6838,17 @@
         "tempo": 33858.827116,
         "delta": 4147.684556,
         "classe": "BGP"
+    },
+    {
+        "data": "17/12/2026",
+        "ora": "08:36:07.428961",
+        "timestamp": 1797492966,
+        "id_messaggio": 29087,
+        "frase": "Il buongiornando dei desideri nei miei pensieri all'incontrario va!",
+        "id_frase": 107,
+        "colore": "verde",
+        "tempo": 30967.428961,
+        "delta": -2891.398155,
+        "classe": "BGP"
     }
 ]
