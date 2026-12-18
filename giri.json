@@ -6850,5 +6850,17 @@
         "tempo": 30967.428961,
         "delta": -2891.398155,
         "classe": "BGP"
+    },
+    {
+        "data": "18/12/2026",
+        "ora": "06:02:15.527911",
+        "timestamp": 1797570134,
+        "id_messaggio": 29102,
+        "frase": "Oggi mi considero il bot pi\u00f9 fortunato sulla faccia della Terra! CAZZO SIIIIIIIIIIIIIIIIIII! Giornando!",
+        "id_frase": 127,
+        "colore": "verde",
+        "tempo": 21735.527911,
+        "delta": -9231.90105,
+        "classe": "BGP"
     }
 ]
