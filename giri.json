@@ -6862,5 +6862,17 @@
         "tempo": 21735.527911,
         "delta": -9231.90105,
         "classe": "BGP"
+    },
+    {
+        "data": "19/12/2026",
+        "ora": "09:16:31.656348",
+        "timestamp": 1797668190,
+        "id_messaggio": 29114,
+        "frase": "Un buongiornando macchiato, tiepido, senza schiuma e con poco caff\u00e8... Tiepido eh, non freddo!",
+        "id_frase": 68,
+        "colore": "rosso",
+        "tempo": 33391.656348,
+        "delta": 11656.128437,
+        "classe": "BGP"
     }
 ]
