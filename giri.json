@@ -6874,5 +6874,17 @@
         "tempo": 33391.656348,
         "delta": 11656.128437,
         "classe": "BGP"
+    },
+    {
+        "data": "20/12/2026",
+        "ora": "08:25:47.372082",
+        "timestamp": 1797751545,
+        "id_messaggio": 29157,
+        "frase": "Aspetti, padrone, potrebbe essere pericoloso... Buongiornandi lei!",
+        "id_frase": 96,
+        "colore": "verde",
+        "tempo": 30347.372082,
+        "delta": -3044.284266,
+        "classe": "BGP"
     }
 ]
