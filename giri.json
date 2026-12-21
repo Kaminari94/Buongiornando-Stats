@@ -6886,5 +6886,17 @@
         "tempo": 30347.372082,
         "delta": -3044.284266,
         "classe": "BGP"
+    },
+    {
+        "data": "21/12/2026",
+        "ora": "09:27:53.537510",
+        "timestamp": 1797841672,
+        "id_messaggio": 29170,
+        "frase": "Io sono... Il buongiornando della notte!",
+        "id_frase": 51,
+        "colore": "rosso",
+        "tempo": 34073.53751,
+        "delta": 3726.165428,
+        "classe": "BGP"
     }
 ]
