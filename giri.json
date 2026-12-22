@@ -6898,5 +6898,17 @@
         "tempo": 34073.53751,
         "delta": 3726.165428,
         "classe": "BGP"
+    },
+    {
+        "data": "22/12/2026",
+        "ora": "10:14:22.945039",
+        "timestamp": 1797930862,
+        "id_messaggio": 29201,
+        "frase": "Quann' 'o mare \u00e8 calmo, ogni strunz \u00e8 marenaro! Giornandoooo!",
+        "id_frase": 154,
+        "colore": "rosso",
+        "tempo": 36862.945039,
+        "delta": 2789.407529,
+        "classe": "BGP"
     }
 ]
