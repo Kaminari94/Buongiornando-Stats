@@ -6910,5 +6910,17 @@
         "tempo": 36862.945039,
         "delta": 2789.407529,
         "classe": "BGP"
+    },
+    {
+        "data": "23/12/2026",
+        "ora": "09:50:35.855638",
+        "timestamp": 1798015835,
+        "id_messaggio": 29206,
+        "frase": "Perch\u00e9 accontentarsi di un buongiorno, quando puoi avere un buongiornando?",
+        "id_frase": 54,
+        "colore": "verde",
+        "tempo": 35435.855638,
+        "delta": -1427.089401,
+        "classe": "BGP"
     }
 ]
