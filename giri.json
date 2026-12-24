@@ -6922,5 +6922,17 @@
         "tempo": 35435.855638,
         "delta": -1427.089401,
         "classe": "BGP"
+    },
+    {
+        "data": "24/12/2026",
+        "ora": "09:23:31.115974",
+        "timestamp": 1798100610,
+        "id_messaggio": 29242,
+        "frase": "Che tu sia dannato se non dici buongiornando almeno una volta al giorno!",
+        "id_frase": 31,
+        "colore": "verde",
+        "tempo": 33811.115974,
+        "delta": -1624.739664,
+        "classe": "BGP"
     }
 ]
