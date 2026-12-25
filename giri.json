@@ -6934,5 +6934,17 @@
         "tempo": 33811.115974,
         "delta": -1624.739664,
         "classe": "BGP"
+    },
+    {
+        "data": "25/12/2026",
+        "ora": "09:41:15.517491",
+        "timestamp": 1798188074,
+        "id_messaggio": 29269,
+        "frase": "Mamma lo diceva sempre: la vita \u00e8 una scatola di buongiornandini, non sai mai quello che ti capita!",
+        "id_frase": 128,
+        "colore": "rosso",
+        "tempo": 34875.517491,
+        "delta": 1064.401517,
+        "classe": "BGP"
     }
 ]
