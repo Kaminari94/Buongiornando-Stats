@@ -6970,5 +6970,17 @@
         "tempo": 22277.058954,
         "delta": -1592.692474,
         "classe": "BGP"
+    },
+    {
+        "data": "28/12/2026",
+        "ora": "10:10:31.849601",
+        "timestamp": 1798449031,
+        "id_messaggio": 29357,
+        "frase": "Dopotutto, domani \u00e8 un altro giornando!",
+        "id_frase": 26,
+        "colore": "rosso",
+        "tempo": 36631.849601,
+        "delta": 14354.790647,
+        "classe": "BGP"
     }
 ]
