@@ -6982,5 +6982,17 @@
         "tempo": 36631.849601,
         "delta": 14354.790647,
         "classe": "BGP"
+    },
+    {
+        "data": "29/12/2026",
+        "ora": "09:55:16.060154",
+        "timestamp": 1798534515,
+        "id_messaggio": 29370,
+        "frase": "Dio perdona, un buongiornandatore no! Buongiornando!",
+        "id_frase": 95,
+        "colore": "verde",
+        "tempo": 35716.060154,
+        "delta": -915.789447,
+        "classe": "BGP"
     }
 ]
