@@ -6994,5 +6994,17 @@
         "tempo": 35716.060154,
         "delta": -915.789447,
         "classe": "BGP"
+    },
+    {
+        "data": "30/12/2026",
+        "ora": "06:58:12.575982",
+        "timestamp": 1798610291,
+        "id_messaggio": 29387,
+        "frase": "May the buongiornando be with you!",
+        "id_frase": 36,
+        "colore": "verde",
+        "tempo": 25092.575982,
+        "delta": -10623.484172,
+        "classe": "BGP"
     }
 ]
