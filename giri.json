@@ -7006,5 +7006,17 @@
         "tempo": 25092.575982,
         "delta": -10623.484172,
         "classe": "BGP"
+    },
+    {
+        "data": "31/12/2026",
+        "ora": "09:57:07.591966",
+        "timestamp": 1798707426,
+        "id_messaggio": 29400,
+        "frase": "Scusami, per\u00f2 ti devo dire una cosa... Sei molto italiano con questo buongiornando!",
+        "id_frase": 76,
+        "colore": "rosso",
+        "tempo": 35827.591966,
+        "delta": 10735.015984,
+        "classe": "BGP"
     }
 ]
