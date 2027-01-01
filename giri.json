@@ -7018,5 +7018,17 @@
         "tempo": 35827.591966,
         "delta": 10735.015984,
         "classe": "BGP"
+    },
+    {
+        "data": "01/01/2027",
+        "ora": "10:09:09.367486",
+        "timestamp": 1798794548,
+        "id_messaggio": 29412,
+        "frase": "Stateve accort... Primm' e cunfett' e poi e difett'. Giornando!",
+        "id_frase": 159,
+        "colore": "rosso",
+        "tempo": 36549.367486,
+        "delta": 721.77552,
+        "classe": "BGP"
     }
 ]
