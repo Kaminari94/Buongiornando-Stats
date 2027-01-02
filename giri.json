@@ -7030,5 +7030,17 @@
         "tempo": 36549.367486,
         "delta": 721.77552,
         "classe": "BGP"
+    },
+    {
+        "data": "02/01/2027",
+        "ora": "06:17:13.197132",
+        "timestamp": 1798867032,
+        "id_messaggio": 29437,
+        "frase": "Nel paese delle meraviglie si inizia la giornata con un buongiornando!",
+        "id_frase": 49,
+        "colore": "verde",
+        "tempo": 22633.197132,
+        "delta": -13916.170354,
+        "classe": "BGP"
     }
 ]
